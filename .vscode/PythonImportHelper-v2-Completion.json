@@ -1,0 +1,724 @@
+[
+    {
+        "label": "datetime",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "datetime",
+        "description": "datetime",
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "EAR_calculator",
+        "description": "EAR_calculator",
+        "isExtraImport": true,
+        "detail": "EAR_calculator",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "EAR_calculator",
+        "description": "EAR_calculator",
+        "isExtraImport": true,
+        "detail": "EAR_calculator",
+        "documentation": {}
+    },
+    {
+        "label": "imutils",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "imutils",
+        "description": "imutils",
+        "detail": "imutils",
+        "documentation": {}
+    },
+    {
+        "label": "face_utils",
+        "importPath": "imutils",
+        "description": "imutils",
+        "isExtraImport": true,
+        "detail": "imutils",
+        "documentation": {}
+    },
+    {
+        "label": "face_utils",
+        "importPath": "imutils",
+        "description": "imutils",
+        "isExtraImport": true,
+        "detail": "imutils",
+        "documentation": {}
+    },
+    {
+        "label": "VideoStream",
+        "importPath": "imutils.video",
+        "description": "imutils.video",
+        "isExtraImport": true,
+        "detail": "imutils.video",
+        "documentation": {}
+    },
+    {
+        "label": "VideoStream",
+        "importPath": "imutils.video",
+        "description": "imutils.video",
+        "isExtraImport": true,
+        "detail": "imutils.video",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib.pyplot",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "matplotlib.pyplot",
+        "description": "matplotlib.pyplot",
+        "detail": "matplotlib.pyplot",
+        "documentation": {}
+    },
+    {
+        "label": "dlib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "dlib",
+        "description": "dlib",
+        "detail": "dlib",
+        "documentation": {}
+    },
+    {
+        "label": "cv2",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "cv2",
+        "description": "cv2",
+        "detail": "cv2",
+        "documentation": {}
+    },
+    {
+        "label": "winsound",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "winsound",
+        "description": "winsound",
+        "detail": "winsound",
+        "documentation": {}
+    },
+    {
+        "label": "serial",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "serial",
+        "description": "serial",
+        "detail": "serial",
+        "documentation": {}
+    },
+    {
+        "label": "distance",
+        "importPath": "scipy.spatial",
+        "description": "scipy.spatial",
+        "isExtraImport": true,
+        "detail": "scipy.spatial",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "pyttsx3",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pyttsx3",
+        "description": "pyttsx3",
+        "detail": "pyttsx3",
+        "documentation": {}
+    },
+    {
+        "label": "send_data",
+        "kind": 2,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "def send_data(x):\n    ardu= serial.Serial('COM7',9600, timeout=.1)\n    print(\"sending alert\")\n    ardu.write(x.encode())\n    ardu.close()\n# Now, loop over all the frames and detect the faces\nwhile True: \n\t# Extract a frame \n\tframe = vs.read()\n\tcv2.putText(frame, \"PRESS 'q' TO EXIT\", (10, 30), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 0, 255), 3) ",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "EAR_THRESHOLD",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "EAR_THRESHOLD = 0.21\n# Declare another costant to hold the consecutive number of frames to consider for a blink \nCONSECUTIVE_FRAMES = 20 \n# Another constant which will work as a threshold for MAR value\nMAR_THRESHOLD = 13\n# Initialize two counters \nBLINK_COUNT = 0 \nFRAME_COUNT = 0 \n# Now, intialize the dlib's face detector model as 'detector' and the landmark predictor model as 'predictor'\nprint(\"[INFO]Loading the predictor.....\")",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "CONSECUTIVE_FRAMES",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "CONSECUTIVE_FRAMES = 20 \n# Another constant which will work as a threshold for MAR value\nMAR_THRESHOLD = 13\n# Initialize two counters \nBLINK_COUNT = 0 \nFRAME_COUNT = 0 \n# Now, intialize the dlib's face detector model as 'detector' and the landmark predictor model as 'predictor'\nprint(\"[INFO]Loading the predictor.....\")\ndetector = dlib.get_frontal_face_detector() \npredictor = dlib.shape_predictor(\"shape_predictor_68_face_landmarks.dat\")",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "MAR_THRESHOLD",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "MAR_THRESHOLD = 13\n# Initialize two counters \nBLINK_COUNT = 0 \nFRAME_COUNT = 0 \n# Now, intialize the dlib's face detector model as 'detector' and the landmark predictor model as 'predictor'\nprint(\"[INFO]Loading the predictor.....\")\ndetector = dlib.get_frontal_face_detector() \npredictor = dlib.shape_predictor(\"shape_predictor_68_face_landmarks.dat\")\n# Grab the indexes of the facial landamarks for the left and right eye respectively \n(lstart, lend) = face_utils.FACIAL_LANDMARKS_IDXS[\"left_eye\"]",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "BLINK_COUNT",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "BLINK_COUNT = 0 \nFRAME_COUNT = 0 \n# Now, intialize the dlib's face detector model as 'detector' and the landmark predictor model as 'predictor'\nprint(\"[INFO]Loading the predictor.....\")\ndetector = dlib.get_frontal_face_detector() \npredictor = dlib.shape_predictor(\"shape_predictor_68_face_landmarks.dat\")\n# Grab the indexes of the facial landamarks for the left and right eye respectively \n(lstart, lend) = face_utils.FACIAL_LANDMARKS_IDXS[\"left_eye\"]\n(rstart, rend) = face_utils.FACIAL_LANDMARKS_IDXS[\"right_eye\"]\n(mstart, mend) = face_utils.FACIAL_LANDMARKS_IDXS[\"mouth\"]",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "FRAME_COUNT",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "FRAME_COUNT = 0 \n# Now, intialize the dlib's face detector model as 'detector' and the landmark predictor model as 'predictor'\nprint(\"[INFO]Loading the predictor.....\")\ndetector = dlib.get_frontal_face_detector() \npredictor = dlib.shape_predictor(\"shape_predictor_68_face_landmarks.dat\")\n# Grab the indexes of the facial landamarks for the left and right eye respectively \n(lstart, lend) = face_utils.FACIAL_LANDMARKS_IDXS[\"left_eye\"]\n(rstart, rend) = face_utils.FACIAL_LANDMARKS_IDXS[\"right_eye\"]\n(mstart, mend) = face_utils.FACIAL_LANDMARKS_IDXS[\"mouth\"]\n# Now start the video stream and allow the camera to warm-up",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "detector",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "detector = dlib.get_frontal_face_detector() \npredictor = dlib.shape_predictor(\"shape_predictor_68_face_landmarks.dat\")\n# Grab the indexes of the facial landamarks for the left and right eye respectively \n(lstart, lend) = face_utils.FACIAL_LANDMARKS_IDXS[\"left_eye\"]\n(rstart, rend) = face_utils.FACIAL_LANDMARKS_IDXS[\"right_eye\"]\n(mstart, mend) = face_utils.FACIAL_LANDMARKS_IDXS[\"mouth\"]\n# Now start the video stream and allow the camera to warm-up\nprint(\"[INFO]Loading Camera.....\")\nvs = VideoStream( 0).start()\ncount_sleep = 0",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "predictor",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "predictor = dlib.shape_predictor(\"shape_predictor_68_face_landmarks.dat\")\n# Grab the indexes of the facial landamarks for the left and right eye respectively \n(lstart, lend) = face_utils.FACIAL_LANDMARKS_IDXS[\"left_eye\"]\n(rstart, rend) = face_utils.FACIAL_LANDMARKS_IDXS[\"right_eye\"]\n(mstart, mend) = face_utils.FACIAL_LANDMARKS_IDXS[\"mouth\"]\n# Now start the video stream and allow the camera to warm-up\nprint(\"[INFO]Loading Camera.....\")\nvs = VideoStream( 0).start()\ncount_sleep = 0\ncount_yawn = 0 ",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "vs",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "vs = VideoStream( 0).start()\ncount_sleep = 0\ncount_yawn = 0 \ndef send_data(x):\n    ardu= serial.Serial('COM7',9600, timeout=.1)\n    print(\"sending alert\")\n    ardu.write(x.encode())\n    ardu.close()\n# Now, loop over all the frames and detect the faces\nwhile True: ",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "count_sleep",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "count_sleep = 0\ncount_yawn = 0 \ndef send_data(x):\n    ardu= serial.Serial('COM7',9600, timeout=.1)\n    print(\"sending alert\")\n    ardu.write(x.encode())\n    ardu.close()\n# Now, loop over all the frames and detect the faces\nwhile True: \n\t# Extract a frame ",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "count_yawn",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "count_yawn = 0 \ndef send_data(x):\n    ardu= serial.Serial('COM7',9600, timeout=.1)\n    print(\"sending alert\")\n    ardu.write(x.encode())\n    ardu.close()\n# Now, loop over all the frames and detect the faces\nwhile True: \n\t# Extract a frame \n\tframe = vs.read()",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "\tframe",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "\tframe = vs.read()\n\tcv2.putText(frame, \"PRESS 'q' TO EXIT\", (10, 30), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 0, 255), 3) \n\t# Resize the frame \n\tframe = imutils.resize(frame, width = 500)\n\t# Convert the frame to grayscale \n\tgray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)\n\t# Detect faces \n\trects = detector(frame, 1)\n\t# Now loop over all the face detections and apply the predictor \n\tfor (i, rect) in enumerate(rects): ",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "\tframe",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "\tframe = imutils.resize(frame, width = 500)\n\t# Convert the frame to grayscale \n\tgray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)\n\t# Detect faces \n\trects = detector(frame, 1)\n\t# Now loop over all the face detections and apply the predictor \n\tfor (i, rect) in enumerate(rects): \n\t\tshape = predictor(gray, rect)\n\t\t# Convert it to a (68, 2) size numpy array \n\t\tshape = face_utils.shape_to_np(shape)",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "\tgray",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "\tgray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)\n\t# Detect faces \n\trects = detector(frame, 1)\n\t# Now loop over all the face detections and apply the predictor \n\tfor (i, rect) in enumerate(rects): \n\t\tshape = predictor(gray, rect)\n\t\t# Convert it to a (68, 2) size numpy array \n\t\tshape = face_utils.shape_to_np(shape)\n\t\t# Draw a rectangle over the detected face \n\t\t(x, y, w, h) = face_utils.rect_to_bb(rect) ",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "\trects",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "\trects = detector(frame, 1)\n\t# Now loop over all the face detections and apply the predictor \n\tfor (i, rect) in enumerate(rects): \n\t\tshape = predictor(gray, rect)\n\t\t# Convert it to a (68, 2) size numpy array \n\t\tshape = face_utils.shape_to_np(shape)\n\t\t# Draw a rectangle over the detected face \n\t\t(x, y, w, h) = face_utils.rect_to_bb(rect) \n\t\tcv2.rectangle(frame, (x, y), (x + w, y + h), (0, 255, 0), 2)\t\n\t\t# Put a number ",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "\t\tshape",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "\t\tshape = predictor(gray, rect)\n\t\t# Convert it to a (68, 2) size numpy array \n\t\tshape = face_utils.shape_to_np(shape)\n\t\t# Draw a rectangle over the detected face \n\t\t(x, y, w, h) = face_utils.rect_to_bb(rect) \n\t\tcv2.rectangle(frame, (x, y), (x + w, y + h), (0, 255, 0), 2)\t\n\t\t# Put a number \n\t\tcv2.putText(frame, \"Driver\", (x - 10, y - 10), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 255, 0), 2)\n\t\tleftEye = shape[lstart:lend]\n\t\trightEye = shape[rstart:rend] ",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "\t\tshape",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "\t\tshape = face_utils.shape_to_np(shape)\n\t\t# Draw a rectangle over the detected face \n\t\t(x, y, w, h) = face_utils.rect_to_bb(rect) \n\t\tcv2.rectangle(frame, (x, y), (x + w, y + h), (0, 255, 0), 2)\t\n\t\t# Put a number \n\t\tcv2.putText(frame, \"Driver\", (x - 10, y - 10), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (0, 255, 0), 2)\n\t\tleftEye = shape[lstart:lend]\n\t\trightEye = shape[rstart:rend] \n\t\tmouth = shape[mstart:mend]\n\t\t# Compute the EAR for both the eyes ",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "\t\tleftEye",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "\t\tleftEye = shape[lstart:lend]\n\t\trightEye = shape[rstart:rend] \n\t\tmouth = shape[mstart:mend]\n\t\t# Compute the EAR for both the eyes \n\t\tleftEAR = eye_aspect_ratio(leftEye)\n\t\trightEAR = eye_aspect_ratio(rightEye)\n\t\t# Take the average of both the EAR\n\t\tEAR = (leftEAR + rightEAR) / 2.0\n\t\t#live datawrite in csv\n\t\tear_list.append(EAR)",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "\t\trightEye",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "\t\trightEye = shape[rstart:rend] \n\t\tmouth = shape[mstart:mend]\n\t\t# Compute the EAR for both the eyes \n\t\tleftEAR = eye_aspect_ratio(leftEye)\n\t\trightEAR = eye_aspect_ratio(rightEye)\n\t\t# Take the average of both the EAR\n\t\tEAR = (leftEAR + rightEAR) / 2.0\n\t\t#live datawrite in csv\n\t\tear_list.append(EAR)\n\t\t#print(ear_list)",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "\t\tmouth",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "\t\tmouth = shape[mstart:mend]\n\t\t# Compute the EAR for both the eyes \n\t\tleftEAR = eye_aspect_ratio(leftEye)\n\t\trightEAR = eye_aspect_ratio(rightEye)\n\t\t# Take the average of both the EAR\n\t\tEAR = (leftEAR + rightEAR) / 2.0\n\t\t#live datawrite in csv\n\t\tear_list.append(EAR)\n\t\t#print(ear_list)\n\t\tts.append(dt.datetime.now().strftime('%H:%M:%S.%f'))",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "\t\tleftEAR",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "\t\tleftEAR = eye_aspect_ratio(leftEye)\n\t\trightEAR = eye_aspect_ratio(rightEye)\n\t\t# Take the average of both the EAR\n\t\tEAR = (leftEAR + rightEAR) / 2.0\n\t\t#live datawrite in csv\n\t\tear_list.append(EAR)\n\t\t#print(ear_list)\n\t\tts.append(dt.datetime.now().strftime('%H:%M:%S.%f'))\n\t\t# Compute the convex hull for both the eyes and then visualize it\n\t\tleftEyeHull = cv2.convexHull(leftEye)",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "\t\trightEAR",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "\t\trightEAR = eye_aspect_ratio(rightEye)\n\t\t# Take the average of both the EAR\n\t\tEAR = (leftEAR + rightEAR) / 2.0\n\t\t#live datawrite in csv\n\t\tear_list.append(EAR)\n\t\t#print(ear_list)\n\t\tts.append(dt.datetime.now().strftime('%H:%M:%S.%f'))\n\t\t# Compute the convex hull for both the eyes and then visualize it\n\t\tleftEyeHull = cv2.convexHull(leftEye)\n\t\trightEyeHull = cv2.convexHull(rightEye)",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "\t\tEAR",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "\t\tEAR = (leftEAR + rightEAR) / 2.0\n\t\t#live datawrite in csv\n\t\tear_list.append(EAR)\n\t\t#print(ear_list)\n\t\tts.append(dt.datetime.now().strftime('%H:%M:%S.%f'))\n\t\t# Compute the convex hull for both the eyes and then visualize it\n\t\tleftEyeHull = cv2.convexHull(leftEye)\n\t\trightEyeHull = cv2.convexHull(rightEye)\n\t\t# Draw the contours \n\t\tcv2.drawContours(frame, [leftEyeHull], -1, (0, 255, 0), 1)",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "\t\tleftEyeHull",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "\t\tleftEyeHull = cv2.convexHull(leftEye)\n\t\trightEyeHull = cv2.convexHull(rightEye)\n\t\t# Draw the contours \n\t\tcv2.drawContours(frame, [leftEyeHull], -1, (0, 255, 0), 1)\n\t\tcv2.drawContours(frame, [rightEyeHull], -1, (0, 255, 0), 1)\n\t\tcv2.drawContours(frame, [mouth], -1, (0, 255, 0), 1)\n\t\tMAR = mouth_aspect_ratio(mouth)\n\t\tmar_list.append(MAR/10)\n\t\t# Check if EAR < EAR_THRESHOLD, if so then it indicates that a blink is taking place \n\t\t# Thus, count the number of frames for which the eye remains closed ",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "\t\trightEyeHull",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "\t\trightEyeHull = cv2.convexHull(rightEye)\n\t\t# Draw the contours \n\t\tcv2.drawContours(frame, [leftEyeHull], -1, (0, 255, 0), 1)\n\t\tcv2.drawContours(frame, [rightEyeHull], -1, (0, 255, 0), 1)\n\t\tcv2.drawContours(frame, [mouth], -1, (0, 255, 0), 1)\n\t\tMAR = mouth_aspect_ratio(mouth)\n\t\tmar_list.append(MAR/10)\n\t\t# Check if EAR < EAR_THRESHOLD, if so then it indicates that a blink is taking place \n\t\t# Thus, count the number of frames for which the eye remains closed \n\t\tif EAR < EAR_THRESHOLD: ",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "\t\tMAR",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "\t\tMAR = mouth_aspect_ratio(mouth)\n\t\tmar_list.append(MAR/10)\n\t\t# Check if EAR < EAR_THRESHOLD, if so then it indicates that a blink is taking place \n\t\t# Thus, count the number of frames for which the eye remains closed \n\t\tif EAR < EAR_THRESHOLD: \n\t\t\tFRAME_COUNT += 1\n\t\t\tcv2.drawContours(frame, [leftEyeHull], -1, (0, 0, 255), 1)\n\t\t\tcv2.drawContours(frame, [rightEyeHull], -1, (0, 0, 255), 1)\n\t\t\tif FRAME_COUNT >= CONSECUTIVE_FRAMES: \n\t\t\t\tcount_sleep += 1",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "\t\t\tFRAME_COUNT",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "\t\t\tFRAME_COUNT = 0\n\t\t#cv2.putText(frame, \"EAR: {:.2f}\".format(EAR), (300, 30), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 0, 255), 2)\n\t\t# Check if the person is yawning\n\t\tif MAR > MAR_THRESHOLD:\n\t\t\tcount_yawn += 1\n\t\t\tcv2.drawContours(frame, [mouth], -1, (0, 0, 255), 1) \n\t\t\tcv2.putText(frame, \"Yawning ALERT!\", (270, 30), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 0, 255), 2)\n\t\t\twinsound.Beep(2000, 3000)\n\tcv2.imshow(\"Output\", frame)\n\tkey = cv2.waitKey(1) & 0xFF ",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "\tkey",
+        "kind": 5,
+        "importPath": "drowsiness",
+        "description": "drowsiness",
+        "peekOfCode": "\tkey = cv2.waitKey(1) & 0xFF \n\tif key == ord('q'):\n\t\tbreak",
+        "detail": "drowsiness",
+        "documentation": {}
+    },
+    {
+        "label": "eye_aspect_ratio",
+        "kind": 2,
+        "importPath": "EAR_calculator",
+        "description": "EAR_calculator",
+        "peekOfCode": "def eye_aspect_ratio(eye):\n\t# Vertical eye landmarks\n\tA = dist.euclidean(eye[1], eye[5])\n\tB = dist.euclidean(eye[2], eye[4])\n\t# Horizontal eye landmarks \n\tC = dist.euclidean(eye[0], eye[3])\n\t# The EAR Equation \n\tEAR = (A + B) / (2.0 * C)\n\treturn EAR\ndef mouth_aspect_ratio(mouth): ",
+        "detail": "EAR_calculator",
+        "documentation": {}
+    },
+    {
+        "label": "mouth_aspect_ratio",
+        "kind": 2,
+        "importPath": "EAR_calculator",
+        "description": "EAR_calculator",
+        "peekOfCode": "def mouth_aspect_ratio(mouth): \n\tA = dist.euclidean(mouth[13], mouth[19])\n\tB = dist.euclidean(mouth[14], mouth[18])\n\tC = dist.euclidean(mouth[15], mouth[17])\n\tMAR = (A + B + C) / 2.0\n\treturn MAR",
+        "detail": "EAR_calculator",
+        "documentation": {}
+    },
+    {
+        "label": "\tA",
+        "kind": 5,
+        "importPath": "EAR_calculator",
+        "description": "EAR_calculator",
+        "peekOfCode": "\tA = dist.euclidean(eye[1], eye[5])\n\tB = dist.euclidean(eye[2], eye[4])\n\t# Horizontal eye landmarks \n\tC = dist.euclidean(eye[0], eye[3])\n\t# The EAR Equation \n\tEAR = (A + B) / (2.0 * C)\n\treturn EAR\ndef mouth_aspect_ratio(mouth): \n\tA = dist.euclidean(mouth[13], mouth[19])\n\tB = dist.euclidean(mouth[14], mouth[18])",
+        "detail": "EAR_calculator",
+        "documentation": {}
+    },
+    {
+        "label": "\tB",
+        "kind": 5,
+        "importPath": "EAR_calculator",
+        "description": "EAR_calculator",
+        "peekOfCode": "\tB = dist.euclidean(eye[2], eye[4])\n\t# Horizontal eye landmarks \n\tC = dist.euclidean(eye[0], eye[3])\n\t# The EAR Equation \n\tEAR = (A + B) / (2.0 * C)\n\treturn EAR\ndef mouth_aspect_ratio(mouth): \n\tA = dist.euclidean(mouth[13], mouth[19])\n\tB = dist.euclidean(mouth[14], mouth[18])\n\tC = dist.euclidean(mouth[15], mouth[17])",
+        "detail": "EAR_calculator",
+        "documentation": {}
+    },
+    {
+        "label": "\tC",
+        "kind": 5,
+        "importPath": "EAR_calculator",
+        "description": "EAR_calculator",
+        "peekOfCode": "\tC = dist.euclidean(eye[0], eye[3])\n\t# The EAR Equation \n\tEAR = (A + B) / (2.0 * C)\n\treturn EAR\ndef mouth_aspect_ratio(mouth): \n\tA = dist.euclidean(mouth[13], mouth[19])\n\tB = dist.euclidean(mouth[14], mouth[18])\n\tC = dist.euclidean(mouth[15], mouth[17])\n\tMAR = (A + B + C) / 2.0\n\treturn MAR",
+        "detail": "EAR_calculator",
+        "documentation": {}
+    },
+    {
+        "label": "\tEAR",
+        "kind": 5,
+        "importPath": "EAR_calculator",
+        "description": "EAR_calculator",
+        "peekOfCode": "\tEAR = (A + B) / (2.0 * C)\n\treturn EAR\ndef mouth_aspect_ratio(mouth): \n\tA = dist.euclidean(mouth[13], mouth[19])\n\tB = dist.euclidean(mouth[14], mouth[18])\n\tC = dist.euclidean(mouth[15], mouth[17])\n\tMAR = (A + B + C) / 2.0\n\treturn MAR",
+        "detail": "EAR_calculator",
+        "documentation": {}
+    },
+    {
+        "label": "\tA",
+        "kind": 5,
+        "importPath": "EAR_calculator",
+        "description": "EAR_calculator",
+        "peekOfCode": "\tA = dist.euclidean(mouth[13], mouth[19])\n\tB = dist.euclidean(mouth[14], mouth[18])\n\tC = dist.euclidean(mouth[15], mouth[17])\n\tMAR = (A + B + C) / 2.0\n\treturn MAR",
+        "detail": "EAR_calculator",
+        "documentation": {}
+    },
+    {
+        "label": "\tB",
+        "kind": 5,
+        "importPath": "EAR_calculator",
+        "description": "EAR_calculator",
+        "peekOfCode": "\tB = dist.euclidean(mouth[14], mouth[18])\n\tC = dist.euclidean(mouth[15], mouth[17])\n\tMAR = (A + B + C) / 2.0\n\treturn MAR",
+        "detail": "EAR_calculator",
+        "documentation": {}
+    },
+    {
+        "label": "\tC",
+        "kind": 5,
+        "importPath": "EAR_calculator",
+        "description": "EAR_calculator",
+        "peekOfCode": "\tC = dist.euclidean(mouth[15], mouth[17])\n\tMAR = (A + B + C) / 2.0\n\treturn MAR",
+        "detail": "EAR_calculator",
+        "documentation": {}
+    },
+    {
+        "label": "\tMAR",
+        "kind": 5,
+        "importPath": "EAR_calculator",
+        "description": "EAR_calculator",
+        "peekOfCode": "\tMAR = (A + B + C) / 2.0\n\treturn MAR",
+        "detail": "EAR_calculator",
+        "documentation": {}
+    },
+    {
+        "label": "load_dataset",
+        "kind": 2,
+        "importPath": "trainingmodel",
+        "description": "trainingmodel",
+        "peekOfCode": "def load_dataset(dataset_path):\n    images = []\n    annotations = []\n    for image_file in os.listdir(dataset_path):\n        image_path = os.path.join(dataset_path, image_file)\n        # Load image\n        image = dlib.load_rgb_image(image_path)\n        images.append(image)\n        # Load corresponding annotation file (e.g., CSV file)\n        annotation_path = os.path.join(dataset_path, image_file.replace(\".jpg\", \".csv\"))",
+        "detail": "trainingmodel",
+        "documentation": {}
+    },
+    {
+        "label": "train_model",
+        "kind": 2,
+        "importPath": "trainingmodel",
+        "description": "trainingmodel",
+        "peekOfCode": "def train_model(images, annotations):\n    # Initialize shape predictor model\n    predictor = dlib.shape_predictor()\n    # Train the model\n    for image, annotation in zip(images, annotations):\n        # Convert annotation to dlib's format (e.g., dlib.full_object_detection)\n        # Train the shape predictor using dlib's shape_predictor_trainer\n        # Update the model parameters based on the training data\n        pass  # Placeholder for actual training code\n    return predictor",
+        "detail": "trainingmodel",
+        "documentation": {}
+    },
+    {
+        "label": "dataset_path",
+        "kind": 5,
+        "importPath": "trainingmodel",
+        "description": "trainingmodel",
+        "peekOfCode": "dataset_path = \"dataset\"\nimages, annotations = load_dataset(dataset_path)\n# Train the model\npredictor = train_model(images, annotations)\n# Save the trained model\npredictor.save(\"facial_landmark_predictor.dat\")",
+        "detail": "trainingmodel",
+        "documentation": {}
+    },
+    {
+        "label": "predictor",
+        "kind": 5,
+        "importPath": "trainingmodel",
+        "description": "trainingmodel",
+        "peekOfCode": "predictor = train_model(images, annotations)\n# Save the trained model\npredictor.save(\"facial_landmark_predictor.dat\")",
+        "detail": "trainingmodel",
+        "documentation": {}
+    },
+    {
+        "label": "send_data",
+        "kind": 2,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "def send_data(x):\n    try:\n        ardu = serial.Serial('COM3', 9600, timeout=.1)\n        print(\"Sending alert\")\n        ardu.write(x.encode())\n        ardu.close()\n    except Exception as e:\n        print(f\"Serial error: {e}\")\n# Head position detection function\ndef get_head_pose(shape, frame):",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "get_head_pose",
+        "kind": 2,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "def get_head_pose(shape, frame):\n    # 3D model points.\n    model_points = np.array([\n        (0.0, 0.0, 0.0),             # Nose tip\n        (0.0, -330.0, -65.0),        # Chin\n        (-225.0, 170.0, -135.0),     # Left eye left corner\n        (225.0, 170.0, -135.0),      # Right eye right corner\n        (-150.0, -150.0, -125.0),    # Left mouth corner\n        (150.0, -150.0, -125.0)      # Right mouth corner\n    ])",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "engine",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "engine = pyttsx3.init()\n# Initialize lists to store aspect ratios and timestamps\near_list = []\ntotal_ear = []\nmar_list = []\ntotal_mar = []\nts = []\ntotal_ts = []\n# Thresholds and constants\nEAR_THRESHOLD = 0.19",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "ear_list",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "ear_list = []\ntotal_ear = []\nmar_list = []\ntotal_mar = []\nts = []\ntotal_ts = []\n# Thresholds and constants\nEAR_THRESHOLD = 0.19\nCONSECUTIVE_FRAMES = 18\nMAR_THRESHOLD = 20",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "total_ear",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "total_ear = []\nmar_list = []\ntotal_mar = []\nts = []\ntotal_ts = []\n# Thresholds and constants\nEAR_THRESHOLD = 0.19\nCONSECUTIVE_FRAMES = 18\nMAR_THRESHOLD = 20\nHEAD_TURN_THRESHOLD = 5  # seconds",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "mar_list",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "mar_list = []\ntotal_mar = []\nts = []\ntotal_ts = []\n# Thresholds and constants\nEAR_THRESHOLD = 0.19\nCONSECUTIVE_FRAMES = 18\nMAR_THRESHOLD = 20\nHEAD_TURN_THRESHOLD = 5  # seconds\nBLINK_COUNT = 0",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "total_mar",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "total_mar = []\nts = []\ntotal_ts = []\n# Thresholds and constants\nEAR_THRESHOLD = 0.19\nCONSECUTIVE_FRAMES = 18\nMAR_THRESHOLD = 20\nHEAD_TURN_THRESHOLD = 5  # seconds\nBLINK_COUNT = 0\nFRAME_COUNT = 0",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "ts",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "ts = []\ntotal_ts = []\n# Thresholds and constants\nEAR_THRESHOLD = 0.19\nCONSECUTIVE_FRAMES = 18\nMAR_THRESHOLD = 20\nHEAD_TURN_THRESHOLD = 5  # seconds\nBLINK_COUNT = 0\nFRAME_COUNT = 0\n# Initialize dlib's face detector and facial landmark predictor",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "total_ts",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "total_ts = []\n# Thresholds and constants\nEAR_THRESHOLD = 0.19\nCONSECUTIVE_FRAMES = 18\nMAR_THRESHOLD = 20\nHEAD_TURN_THRESHOLD = 5  # seconds\nBLINK_COUNT = 0\nFRAME_COUNT = 0\n# Initialize dlib's face detector and facial landmark predictor\nprint(\"[INFO] Loading the predictor.....\")",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "EAR_THRESHOLD",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "EAR_THRESHOLD = 0.19\nCONSECUTIVE_FRAMES = 18\nMAR_THRESHOLD = 20\nHEAD_TURN_THRESHOLD = 5  # seconds\nBLINK_COUNT = 0\nFRAME_COUNT = 0\n# Initialize dlib's face detector and facial landmark predictor\nprint(\"[INFO] Loading the predictor.....\")\ndetector = dlib.get_frontal_face_detector()\npredictor = dlib.shape_predictor(\"shape_predictor_68_face_landmarks.dat\")",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "CONSECUTIVE_FRAMES",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "CONSECUTIVE_FRAMES = 18\nMAR_THRESHOLD = 20\nHEAD_TURN_THRESHOLD = 5  # seconds\nBLINK_COUNT = 0\nFRAME_COUNT = 0\n# Initialize dlib's face detector and facial landmark predictor\nprint(\"[INFO] Loading the predictor.....\")\ndetector = dlib.get_frontal_face_detector()\npredictor = dlib.shape_predictor(\"shape_predictor_68_face_landmarks.dat\")\n# Get indexes for eyes and mouth",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "MAR_THRESHOLD",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "MAR_THRESHOLD = 20\nHEAD_TURN_THRESHOLD = 5  # seconds\nBLINK_COUNT = 0\nFRAME_COUNT = 0\n# Initialize dlib's face detector and facial landmark predictor\nprint(\"[INFO] Loading the predictor.....\")\ndetector = dlib.get_frontal_face_detector()\npredictor = dlib.shape_predictor(\"shape_predictor_68_face_landmarks.dat\")\n# Get indexes for eyes and mouth\n(lstart, lend) = face_utils.FACIAL_LANDMARKS_IDXS[\"left_eye\"]",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "HEAD_TURN_THRESHOLD",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "HEAD_TURN_THRESHOLD = 5  # seconds\nBLINK_COUNT = 0\nFRAME_COUNT = 0\n# Initialize dlib's face detector and facial landmark predictor\nprint(\"[INFO] Loading the predictor.....\")\ndetector = dlib.get_frontal_face_detector()\npredictor = dlib.shape_predictor(\"shape_predictor_68_face_landmarks.dat\")\n# Get indexes for eyes and mouth\n(lstart, lend) = face_utils.FACIAL_LANDMARKS_IDXS[\"left_eye\"]\n(rstart, rend) = face_utils.FACIAL_LANDMARKS_IDXS[\"right_eye\"]",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "BLINK_COUNT",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "BLINK_COUNT = 0\nFRAME_COUNT = 0\n# Initialize dlib's face detector and facial landmark predictor\nprint(\"[INFO] Loading the predictor.....\")\ndetector = dlib.get_frontal_face_detector()\npredictor = dlib.shape_predictor(\"shape_predictor_68_face_landmarks.dat\")\n# Get indexes for eyes and mouth\n(lstart, lend) = face_utils.FACIAL_LANDMARKS_IDXS[\"left_eye\"]\n(rstart, rend) = face_utils.FACIAL_LANDMARKS_IDXS[\"right_eye\"]\n(mstart, mend) = face_utils.FACIAL_LANDMARKS_IDXS[\"mouth\"]",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "FRAME_COUNT",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "FRAME_COUNT = 0\n# Initialize dlib's face detector and facial landmark predictor\nprint(\"[INFO] Loading the predictor.....\")\ndetector = dlib.get_frontal_face_detector()\npredictor = dlib.shape_predictor(\"shape_predictor_68_face_landmarks.dat\")\n# Get indexes for eyes and mouth\n(lstart, lend) = face_utils.FACIAL_LANDMARKS_IDXS[\"left_eye\"]\n(rstart, rend) = face_utils.FACIAL_LANDMARKS_IDXS[\"right_eye\"]\n(mstart, mend) = face_utils.FACIAL_LANDMARKS_IDXS[\"mouth\"]\n# Camera setup",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "detector",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "detector = dlib.get_frontal_face_detector()\npredictor = dlib.shape_predictor(\"shape_predictor_68_face_landmarks.dat\")\n# Get indexes for eyes and mouth\n(lstart, lend) = face_utils.FACIAL_LANDMARKS_IDXS[\"left_eye\"]\n(rstart, rend) = face_utils.FACIAL_LANDMARKS_IDXS[\"right_eye\"]\n(mstart, mend) = face_utils.FACIAL_LANDMARKS_IDXS[\"mouth\"]\n# Camera setup\nprint(\"[INFO] Loading Camera.....\")\nvs = VideoStream(0).start()\n# Counters",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "predictor",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "predictor = dlib.shape_predictor(\"shape_predictor_68_face_landmarks.dat\")\n# Get indexes for eyes and mouth\n(lstart, lend) = face_utils.FACIAL_LANDMARKS_IDXS[\"left_eye\"]\n(rstart, rend) = face_utils.FACIAL_LANDMARKS_IDXS[\"right_eye\"]\n(mstart, mend) = face_utils.FACIAL_LANDMARKS_IDXS[\"mouth\"]\n# Camera setup\nprint(\"[INFO] Loading Camera.....\")\nvs = VideoStream(0).start()\n# Counters\ncount_sleep = 0",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "vs",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "vs = VideoStream(0).start()\n# Counters\ncount_sleep = 0\ncount_yawn = 0\nhead_turn_start = None\nhead_turned = False\n# Serial Communication\ndef send_data(x):\n    try:\n        ardu = serial.Serial('COM3', 9600, timeout=.1)",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "count_sleep",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "count_sleep = 0\ncount_yawn = 0\nhead_turn_start = None\nhead_turned = False\n# Serial Communication\ndef send_data(x):\n    try:\n        ardu = serial.Serial('COM3', 9600, timeout=.1)\n        print(\"Sending alert\")\n        ardu.write(x.encode())",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "count_yawn",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "count_yawn = 0\nhead_turn_start = None\nhead_turned = False\n# Serial Communication\ndef send_data(x):\n    try:\n        ardu = serial.Serial('COM3', 9600, timeout=.1)\n        print(\"Sending alert\")\n        ardu.write(x.encode())\n        ardu.close()",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "head_turn_start",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "head_turn_start = None\nhead_turned = False\n# Serial Communication\ndef send_data(x):\n    try:\n        ardu = serial.Serial('COM3', 9600, timeout=.1)\n        print(\"Sending alert\")\n        ardu.write(x.encode())\n        ardu.close()\n    except Exception as e:",
+        "detail": "withheadpos",
+        "documentation": {}
+    },
+    {
+        "label": "head_turned",
+        "kind": 5,
+        "importPath": "withheadpos",
+        "description": "withheadpos",
+        "peekOfCode": "head_turned = False\n# Serial Communication\ndef send_data(x):\n    try:\n        ardu = serial.Serial('COM3', 9600, timeout=.1)\n        print(\"Sending alert\")\n        ardu.write(x.encode())\n        ardu.close()\n    except Exception as e:\n        print(f\"Serial error: {e}\")",
+        "detail": "withheadpos",
+        "documentation": {}
+    }
+]
