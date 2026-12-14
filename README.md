@@ -92,7 +92,6 @@ This combination of computer vision and embedded hardware provides both auditory
 - Bluetooth communication.
 - Cost-effective hardware implementation.
 
----
 
 🔧 Hardware Requirements
 
@@ -124,37 +123,6 @@ This combination of computer vision and embedded hardware provides both auditory
   <tr><td>NumPy</td><td>Numerical Operations</td></tr>
   <tr><td>Embedded C</td><td>ESP32 Development</td></tr>
 </table>---
----
-📂 Project Structure
-
-Driver-Drowsiness-Detection/
-│
-├── dataset/
-│   ├── open_eyes/
-│   └── closed_eyes/
-│
-├── models/
-│   └── cnn_model.h5
-│
-├── haarcascade/
-│   ├── haarcascade_frontalface_alt.xml
-│   └── haarcascade_eye.xml
-│
-├── facial_landmarks/
-│   └── shape_predictor_68_face_landmarks.dat
-│
-├── hardware/
-│   └── esp32/
-│       └── esp32_code.ino
-│
-├── src/
-│   ├── main.py
-│   └── withheadpos.py
-│
-├── requirements.txt
-├── README.md
-└── LICENSE
----
 📁 Folder Description
 
 <table>
