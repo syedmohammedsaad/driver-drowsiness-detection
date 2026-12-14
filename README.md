@@ -124,7 +124,7 @@ This combination of computer vision and embedded hardware provides both auditory
   <tr><td>NumPy</td><td>Numerical Operations</td></tr>
   <tr><td>Embedded C</td><td>ESP32 Development</td></tr>
 </table>---
-
+---
 📂 Project Structure
 
 Driver-Drowsiness-Detection/
@@ -154,7 +154,7 @@ Driver-Drowsiness-Detection/
 ├── requirements.txt
 ├── README.md
 └── LICENSE
-
+---
 📁 Folder Description
 
 <table>
