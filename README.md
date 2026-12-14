@@ -39,59 +39,17 @@ The main goal is to develop an affordable, efficient, and real-time driver safet
     <th>Technology 1</th>
     <th>Technology 2</th>
   </tr>
-  <tr>
-    <td>Programming Languages</td>
-    <td>Python 3.7.9</td>
-    <td>Embedded C</td>
-  </tr>
-  <tr>
-    <td>Computer Vision</td>
-    <td>OpenCV</td>
-    <td>Haar Cascade</td>
-  </tr>
-  <tr>
-    <td>Deep Learning</td>
-    <td>CNN</td>
-    <td>Facial Landmarks</td>
-  </tr>
-  <tr>
-    <td>Data Processing</td>
-    <td>NumPy</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>Audio Alert</td>
-    <td>Pygame</td>
-    <td>Buzzer</td>
-  </tr>
-  <tr>
-    <td>Hardware</td>
-    <td>ESP32</td>
-    <td>Vibration Motor</td>
-  </tr>
-  <tr>
-    <td>Image Acquisition</td>
-    <td>Webcam</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>Communication</td>
-    <td>Bluetooth</td>
-    <td>—</td>
-  </tr>
-  <tr>
-    <td>Development Tools</td>
-    <td>VS Code</td>
-    <td>Arduino IDE</td>
-  </tr>
-  <tr>
-    <td>Version Control</td>
-    <td>Git</td>
-    <td>GitHub</td>
-  </tr>
-</table>
-
----
+  <tr><td>Programming Languages</td><td>Python 3.7.9</td><td>Embedded C</td></tr>
+  <tr><td>Computer Vision</td><td>OpenCV</td><td>Haar Cascade</td></tr>
+  <tr><td>Deep Learning</td><td>CNN</td><td>Facial Landmarks</td></tr>
+  <tr><td>Data Processing</td><td>NumPy</td><td>—</td></tr>
+  <tr><td>Audio Alert</td><td>Pygame</td><td>Buzzer</td></tr>
+  <tr><td>Hardware</td><td>ESP32</td><td>Vibration Motor</td></tr>
+  <tr><td>Image Acquisition</td><td>Webcam</td><td>—</td></tr>
+  <tr><td>Communication</td><td>Bluetooth</td><td>—</td></tr>
+  <tr><td>Development Tools</td><td>VS Code</td><td>Arduino IDE</td></tr>
+  <tr><td>Version Control</td><td>Git</td><td>GitHub</td></tr>
+</table>---
 
 🏗️ System Architecture
 
@@ -138,28 +96,34 @@ This combination of computer vision and embedded hardware provides both auditory
 
 🔧 Hardware Requirements
 
-Component| Specification
-Microcontroller| ESP32
-Camera| Built-in Webcam
-Vibration Motor| 1
-RAM| Minimum 4 GB
-Storage| Minimum 20 GB
-Computer| Laptop or Desktop
-
----
+<table>
+  <tr>
+    <th>Component</th>
+    <th>Specification</th>
+  </tr>
+  <tr><td>Microcontroller</td><td>ESP32</td></tr>
+  <tr><td>Camera</td><td>Built-in Webcam</td></tr>
+  <tr><td>Vibration Motor</td><td>1</td></tr>
+  <tr><td>RAM</td><td>Minimum 4 GB</td></tr>
+  <tr><td>Storage</td><td>Minimum 20 GB</td></tr>
+  <tr><td>Computer</td><td>Laptop or Desktop</td></tr>
+</table>---
 
 💻 Software Requirements
 
-Software| Version / Details
-Python| 3.7.9
-Visual Studio Code| Code Editor
-Arduino IDE| ESP32 Programming
-OpenCV| Image Processing
-Pygame| Audio Alert
-NumPy| Numerical Operations
-Embedded C| ESP32 Development
-
----
+<table>
+  <tr>
+    <th>Software</th>
+    <th>Version / Details</th>
+  </tr>
+  <tr><td>Python</td><td>3.7.9</td></tr>
+  <tr><td>Visual Studio Code</td><td>Code Editor</td></tr>
+  <tr><td>Arduino IDE</td><td>ESP32 Programming</td></tr>
+  <tr><td>OpenCV</td><td>Image Processing</td></tr>
+  <tr><td>Pygame</td><td>Audio Alert</td></tr>
+  <tr><td>NumPy</td><td>Numerical Operations</td></tr>
+  <tr><td>Embedded C</td><td>ESP32 Development</td></tr>
+</table>---
 
 📂 Project Structure
 
@@ -193,18 +157,21 @@ Driver-Drowsiness-Detection/
 
 📁 Folder Description
 
-Folder / File| Description
-"dataset/"| Contains open-eye and closed-eye image datasets.
-"models/"| Stores the trained CNN model.
-"haarcascade/"| Contains Haar Cascade XML files for face and eye detection.
-"facial_landmarks/"| Stores the 68-point facial landmark predictor.
-"hardware/esp32/"| Contains ESP32 programming code.
-"src/"| Contains the main Python application and supporting scripts.
-"requirements.txt"| Lists the required Python libraries.
-"README.md"| Contains project documentation.
-"LICENSE"| Defines project usage and distribution terms.
-
----
+<table>
+  <tr>
+    <th>Folder / File</th>
+    <th>Description</th>
+  </tr>
+  <tr><td>dataset/</td><td>Contains open-eye and closed-eye image datasets.</td></tr>
+  <tr><td>models/</td><td>Stores the trained CNN model.</td></tr>
+  <tr><td>haarcascade/</td><td>Contains Haar Cascade XML files for face and eye detection.</td></tr>
+  <tr><td>facial_landmarks/</td><td>Stores the 68-point facial landmark predictor.</td></tr>
+  <tr><td>hardware/esp32/</td><td>Contains ESP32 programming code.</td></tr>
+  <tr><td>src/</td><td>Contains the main Python application and supporting scripts.</td></tr>
+  <tr><td>requirements.txt</td><td>Lists the required Python libraries.</td></tr>
+  <tr><td>README.md</td><td>Contains project documentation.</td></tr>
+  <tr><td>LICENSE</td><td>Defines project usage and distribution terms.</td></tr>
+</table>---
 
 🚀 Installation and Execution
 
@@ -229,7 +196,7 @@ Step 4: Hardware Setup
 
 Step 5: Run the Application
 
-python main.py
+python src/main.py
 
 ---
 
@@ -286,15 +253,18 @@ Project Domain: Artificial Intelligence | Machine Learning | Computer Vision | E
 
 🎓 Project Information
 
-Detail| Information
-Project Title| Driver Drowsiness Detection System Using Facial Detection Landmarks
-Project Type| Major Academic Project
-Subject| Project Phase-1
-Subject Code| BCS685
-Institution| ATME College of Engineering
-Department| Computer Science and Engineering
-
----
+<table>
+  <tr>
+    <th>Detail</th>
+    <th>Information</th>
+  </tr>
+  <tr><td>Project Title</td><td>Driver Drowsiness Detection System Using Facial Detection Landmarks</td></tr>
+  <tr><td>Project Type</td><td>Major Academic Project</td></tr>
+  <tr><td>Subject</td><td>Project Phase-1</td></tr>
+  <tr><td>Subject Code</td><td>BCS685</td></tr>
+  <tr><td>Institution</td><td>ATME College of Engineering</td></tr>
+  <tr><td>Department</td><td>Computer Science and Engineering</td></tr>
+</table>---
 
 ⚠️ Disclaimer
 
