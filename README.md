@@ -33,18 +33,63 @@ The main goal is to develop an affordable, efficient, and real-time driver safet
 
 🛠️ Technologies Used
 
-Technology| Application
-Python 3.7.9| Main programming language
-OpenCV| Real-time image processing
-Haar Cascade| Face and eye detection
-CNN| Eye-state classification
-Pygame| Audio alarm generation
-NumPy| Numerical operations
-ESP32| Microcontroller-based alert system
-Bluetooth| Wireless communication
-Embedded C| ESP32 programming
-Arduino IDE| ESP32 development
-VS Code| Python development
+<table>
+  <tr>
+    <th>Category</th>
+    <th>Technology 1</th>
+    <th>Technology 2</th>
+  </tr>
+  <tr>
+    <td>Programming Languages</td>
+    <td>Python 3.7.9</td>
+    <td>Embedded C</td>
+  </tr>
+  <tr>
+    <td>Computer Vision</td>
+    <td>OpenCV</td>
+    <td>Haar Cascade</td>
+  </tr>
+  <tr>
+    <td>Deep Learning</td>
+    <td>CNN</td>
+    <td>Facial Landmarks</td>
+  </tr>
+  <tr>
+    <td>Data Processing</td>
+    <td>NumPy</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Audio Alert</td>
+    <td>Pygame</td>
+    <td>Buzzer</td>
+  </tr>
+  <tr>
+    <td>Hardware</td>
+    <td>ESP32</td>
+    <td>Vibration Motor</td>
+  </tr>
+  <tr>
+    <td>Image Acquisition</td>
+    <td>Webcam</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Communication</td>
+    <td>Bluetooth</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Development Tools</td>
+    <td>VS Code</td>
+    <td>Arduino IDE</td>
+  </tr>
+  <tr>
+    <td>Version Control</td>
+    <td>Git</td>
+    <td>GitHub</td>
+  </tr>
+</table>
 
 ---
 
@@ -105,13 +150,14 @@ Computer| Laptop or Desktop
 
 💻 Software Requirements
 
-- Python 3.7.9
-- Visual Studio Code
-- Arduino IDE
-- OpenCV
-- Pygame
-- NumPy
-- Embedded C development environment
+Software| Version / Details
+Python| 3.7.9
+Visual Studio Code| Code Editor
+Arduino IDE| ESP32 Programming
+OpenCV| Image Processing
+Pygame| Audio Alert
+NumPy| Numerical Operations
+Embedded C| ESP32 Development
 
 ---
 
@@ -127,18 +173,36 @@ Driver-Drowsiness-Detection/
 │   └── cnn_model.h5
 │
 ├── haarcascade/
-│   ├── haarcascade_frontalface_default.xml
+│   ├── haarcascade_frontalface_alt.xml
 │   └── haarcascade_eye.xml
 │
-├── esp32/
-│   └── esp32_code.ino
+├── facial_landmarks/
+│   └── shape_predictor_68_face_landmarks.dat
 │
-├── main.py
+├── hardware/
+│   └── esp32/
+│       └── esp32_code.ino
+│
+├── src/
+│   ├── main.py
+│   └── withheadpos.py
+│
 ├── requirements.txt
 ├── README.md
 └── LICENSE
 
-Note: This is a suggested folder structure. Update it to match the actual files in your repository.
+📁 Folder Description
+
+Folder / File| Description
+"dataset/"| Contains open-eye and closed-eye image datasets.
+"models/"| Stores the trained CNN model.
+"haarcascade/"| Contains Haar Cascade XML files for face and eye detection.
+"facial_landmarks/"| Stores the 68-point facial landmark predictor.
+"hardware/esp32/"| Contains ESP32 programming code.
+"src/"| Contains the main Python application and supporting scripts.
+"requirements.txt"| Lists the required Python libraries.
+"README.md"| Contains project documentation.
+"LICENSE"| Defines project usage and distribution terms.
 
 ---
 
@@ -166,8 +230,6 @@ Step 4: Hardware Setup
 Step 5: Run the Application
 
 python main.py
-
-Note: Update the commands, dependencies and execution steps according to the actual source code.
 
 ---
 
@@ -213,7 +275,9 @@ Note: Update the commands, dependencies and execution steps according to the act
 - Umme Kulsum
 
 Institution: ATME College of Engineering
+
 Department: Computer Science and Engineering
+
 Project Guide: Mrs. Amitha S
 
 Project Domain: Artificial Intelligence | Machine Learning | Computer Vision | Embedded Systems
