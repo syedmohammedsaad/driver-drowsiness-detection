@@ -138,7 +138,7 @@ Driver-Drowsiness-Detection/
 ├── README.md
 └── LICENSE
 
-Note: This is a suggested folder structure. Update it according to the actual project files.
+Note: The above folder structure is a suggested organization. Actual filenames and folders may vary depending on the implementation.
 
 ---
 
@@ -167,7 +167,7 @@ Step 5: Run the Application
 
 python main.py
 
-Note: Update the commands and dependencies according to the actual source code.
+Note: Update the commands, dependencies and execution steps according to the actual source code.
 
 ---
 
@@ -246,6 +246,6 @@ It is intended to assist in identifying signs of driver drowsiness and should no
 
 <p align="center">
   <b>Developed with ❤️ by Syed Mohammed Saad and Umme Kulsum</b>
-  <br>
+  <br/>
   <i>Building Technology for Safer Roads.</i>
 </p>
