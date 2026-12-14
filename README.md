@@ -2,7 +2,9 @@
 
 <p align="center">
   <b>A Real-Time Driver Safety Monitoring System Using Computer Vision, Deep Learning and ESP32</b>
-</p>📌 About the Project
+</p>---
+
+📌 About the Project
 
 Driver drowsiness is one of the major causes of road accidents. Fatigue and lack of alertness can affect a driver's ability to react to unexpected situations, increasing the risk of accidents.
 
@@ -13,6 +15,8 @@ OpenCV and Haar Cascade classifiers are used for facial and eye detection, while
 When prolonged eye closure is detected beyond a predefined threshold, the system activates an audio alarm using the Pygame library. Additionally, an ESP32 microcontroller communicates with the system through Bluetooth and activates a vibration motor to provide a physical alert.
 
 The main goal is to develop an affordable, efficient, and real-time driver safety system that helps prevent accidents caused by drowsiness.
+
+---
 
 🎯 Project Objectives
 
@@ -25,7 +29,9 @@ The main goal is to develop an affordable, efficient, and real-time driver safet
 - Activate a vibration motor to provide additional warnings.
 - Improve driver awareness and contribute to road safety.
 
-⚙️ Technologies Used
+---
+
+🛠️ Technologies Used
 
 Technology| Application
 Python 3.7.9| Main programming language
@@ -40,6 +46,8 @@ Embedded C| ESP32 programming
 Arduino IDE| ESP32 development
 VS Code| Python development
 
+---
+
 🏗️ System Architecture
 
 The proposed system consists of the following stages:
@@ -53,6 +61,8 @@ The proposed system consists of the following stages:
 7. ESP32 Communication: A Bluetooth signal is transmitted to the ESP32.
 8. Physical Alert: The ESP32 activates the vibration motor and buzzer to alert the driver.
 
+---
+
 🔄 Working Principle
 
 The system continuously analyses the driver's facial expressions using a webcam.
@@ -64,6 +74,8 @@ The system continuously analyses the driver's facial expressions using a webcam.
 - Physical Warning: The vibration motor is activated to provide an additional physical alert.
 
 This combination of computer vision and embedded hardware provides both auditory and physical warnings.
+
+---
 
 ⭐ Key Features
 
@@ -77,6 +89,8 @@ This combination of computer vision and embedded hardware provides both auditory
 - Bluetooth communication.
 - Cost-effective hardware implementation.
 
+---
+
 🔧 Hardware Requirements
 
 Component| Specification
@@ -86,6 +100,8 @@ Vibration Motor| 1
 RAM| Minimum 4 GB
 Storage| Minimum 20 GB
 Computer| Laptop or Desktop
+
+---
 
 💻 Software Requirements
 
@@ -97,7 +113,9 @@ Computer| Laptop or Desktop
 - NumPy
 - Embedded C development environment
 
-📂 Suggested Project Structure
+---
+
+📂 Project Structure
 
 Driver-Drowsiness-Detection/
 │
@@ -120,7 +138,9 @@ Driver-Drowsiness-Detection/
 ├── README.md
 └── LICENSE
 
-Note: This is a suggested repository structure. Actual filenames and folders may vary depending on the implementation.
+Note: This is a suggested folder structure. Update it according to the actual project files.
+
+---
 
 🚀 Installation and Execution
 
@@ -147,7 +167,9 @@ Step 5: Run the Application
 
 python main.py
 
-Important: The execution command, dependencies, and hardware connections should be adjusted according to the actual source code and implementation.
+Note: Update the commands and dependencies according to the actual source code.
+
+---
 
 📈 Advantages
 
@@ -158,6 +180,8 @@ Important: The execution command, dependencies, and hardware connections should 
 5. Easy Implementation: Uses Python, OpenCV, and an affordable ESP32 controller.
 6. Road Safety: Helps identify signs of drowsiness and provides timely warnings.
 
+---
+
 🔮 Future Enhancements
 
 - Integration of head-pose estimation.
@@ -166,6 +190,8 @@ Important: The execution command, dependencies, and hardware connections should 
 - Enhanced detection under different lighting conditions.
 - Adaptive alert mechanisms based on driver behaviour.
 - Improved accuracy using advanced deep learning architectures.
+
+---
 
 📚 References
 
@@ -178,6 +204,8 @@ Important: The execution command, dependencies, and hardware connections should 
 4. W. Deng and R. Wu, "Real-Time Driver-Drowsiness Detection System Using Facial Features," IEEE Transactions on Intelligent Transportation Systems, 2019.
 
 5. G. Adarsh, S. Singh, and B. Hazela, "Drowsiness Detection System in Real Time Based on Behavioural Characteristics of Driver using Machine Learning Approach," Journal of Informatics Electrical and Electronics Engineering, 2023.
+
+---
 
 👨‍💻 Project Contributors
 
@@ -194,6 +222,8 @@ Project Guide: Mrs. Amitha S
 
 Project Domain: Artificial Intelligence | Machine Learning | Computer Vision | Embedded Systems
 
+---
+
 🎓 Project Information
 
 Detail| Information
@@ -203,6 +233,8 @@ Subject| Project Phase-1
 Subject Code| BCS685
 Institution| ATME College of Engineering
 Department| Computer Science and Engineering
+
+---
 
 ⚠️ Disclaimer
 
@@ -214,6 +246,6 @@ It is intended to assist in identifying signs of driver drowsiness and should no
 
 <p align="center">
   <b>Developed with ❤️ by Syed Mohammed Saad and Umme Kulsum</b>
-  <br/>
+  <br>
   <i>Building Technology for Safer Roads.</i>
 </p>
