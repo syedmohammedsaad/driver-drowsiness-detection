@@ -190,6 +190,18 @@ python src/main.py
 
 ---
 
+## Repository Setup and Safety Notes
+
+1. Clone the repository and review the documentation in `docs/` before connecting hardware.
+2. Use a compatible Python environment and install the dependencies required by the scripts, including OpenCV, NumPy and Pygame where used.
+3. Review `withheadpos.py` and `EAR_calculator.py` to understand the camera-processing workflow and required model assets before execution.
+4. Keep the facial-landmark model file and Haar cascade asset at the paths expected by the scripts, or update those paths in your local configuration.
+5. Test camera, audio and ESP32/vibration-motor integration in a controlled environment before any demonstration.
+
+This is an academic prototype, not a certified driver-monitoring or vehicle-safety system. It must not be relied on as a substitute for safe driving or certified safety equipment.
+
+---
+
 📚 References
 
 1. A. Varanasi and V. Puram, "Advanced Driver Drowsiness Detection: Integrating CNN and ANN Technologies for Proactive Road Safety," International Journal of Intelligent Systems and Applications in Engineering, 2024.
